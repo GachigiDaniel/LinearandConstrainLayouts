@@ -21,7 +21,7 @@
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="@color/purple_200"
+            android:background="@color/blue"
             android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
             android:title="Tenant Management App" />
 
@@ -51,7 +51,7 @@
             android:text='@{"Status: " + (viewModel.counter > 0 ? \"Positive\" : viewModel.counter &lt; 0 ? \"Negative\" : \"Zero\")}'
             android:textSize="16sp"
             android:textStyle="italic"
-            android:textColor="@color/purple_500"
+            android:textColor="@color/navy_500"
             android:layout_gravity="center_horizontal"
             android:layout_marginBottom="20dp" />
 
